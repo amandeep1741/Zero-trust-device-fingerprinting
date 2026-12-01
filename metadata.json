@@ -1,0 +1,6 @@
+{
+  "name": "TrustPrint — Zero Trust Device Fingerprinting & Access Control",
+  "description": "Zero Trust device fingerprinting and access control dashboard using OS version, open TCP ports, and MAC vendor OUI telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
